@@ -1,0 +1,1 @@
+This page should be modified after finishing UERANSIM UE and gNB Configuration
